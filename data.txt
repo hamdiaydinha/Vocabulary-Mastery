@@ -1,0 +1,471 @@
+#1|Discover Canada
+@Way In|10
+US|Vereinigte Staaten
+polar bear|Eisbär
+ice hockey|Eishockey
+Canadian|Kanadier;Kanadierin;kanadisch;aus Kanada
+to skate|Schlittschuh laufen;skaten
+@Way In|11
+wilderness|Wildnis
+to fascinate|faszinieren;begeistern
+explorer|Entdecker;Entdeckerin;Forscher;Forscherin
+grizzly bear|Grizzlybär
+moose|Elch
+challenging|herausfordernd;schwierig
+official language|Amtssprache
+province|Provinz
+indigenous people|einheimisches Volk;Ureinwohner;Ureinwohnerinnen
+natural resource|Rohstoff;Bodenschatz;Ressource
+reserve|Reserve;Vorkommen
+Venezuela|Venezuela
+Saudi Arabia|Saudi-Arabien
+to export|exportieren;ausführen
+ambition|Ziel
+oppression|Unterdrückung
+ceremony|Festakt;Zeremonie
+oath|Eid
+citizenship|Staatsbürgerschaft;Staatsangehörigkeit
+@Station 1|Box
+coach|Trainer;Trainerin
+period|Spielzeit;Periode;Zeitspanne;Drittel
+to quit|verlassen;aufhören;aufgeben
+parkour|Parkour
+dependent|abhängig
+lacrosse|Lacrosse
+committed|engagiert
+to rely on|sich verlassen auf;vertrauen auf
+penalty|Strafe;Elfmeter
+demanding|anspruchsvoll;anstrengend;fordernd
+discipline|Disziplin
+workout|Trainingseinheit;Übungseinheit;Workout
+to pass|weitergeben;passen
+to train|trainieren;ausbilden
+commitment|Engagement;Einsatz
+ambition|Ehrgeiz;Streben;Ambitionen
+enthusiastic|enthusiastisch;begeistert
+industrious|fleißig
+reluctant|zögernd;widerwillig
+American football|American Football
+soccer|Fußball
+@Station 1|12
+spirit|Geist;Stimmung
+at its best|vom Feinsten
+stupid|dumm;blöd
+though|jedoch
+individual|einzeln;individuell
+as long as|solange;sofern
+on one's own|allein;für sich
+to require|erfordern;benötigen
+at the same time|zur selben Zeit;gleichzeitig
+@Station 1|14
+live|live
+@Station 2|Box
+to affect|beeinflussen;beeinträchtigen;betreffen
+to break open|aufbrechen;mit Gewalt öffnen
+to rise|steigen;aufgehen;sich erheben
+to extract|gewinnen;entnehmen;herausnehmen
+damage|Schaden;Beschädigung
+to get sth out of sth|etwas aus etwas herausholen
+extraction|Gewinnung
+emission|Emission;Ausstoß
+to destroy|zerstören
+leak|Leck
+deforestation|Abholzung;Entwaldung
+extinction|Aussterben
+to emit|ausstoßen;absondern
+to flood|fluten;überfluten;überschwemmen
+@Station 2|16
+production|Produktion;Herstellung
+natural gas|Erdgas;Naturgas
+hydro|Wasser-
+nuclear|nuklear;Atom-
+crude oil|Erdöl;Rohöl
+fossil fuel|fossiler Brennstoff
+fuel|Treibstoff
+fracking|Fracking
+ground|Boden;Erdboden
+to support|unterstützen;befürworten
+worth|wert
+advantage|Vorteil
+CO2 (carbon dioxide)|Kohlendioxid
+transport|Transport
+pipeline|Rohrleitung;Pipeline
+supporter|Anhänger;Anhängerin;Fan
+to transport|transportieren;befördern
+@Station 2|17
+power|Energie;Kraft;Macht
+in addition|des Weiteren;darüber hinaus
+dam|Damm;Staumauer
+politician|Politiker;Politikerin
+@Station 2|18
+collection|Sammlung;Kollektion
+export|Export;Ausfuhr
+improvement|Verbesserung
+concentration|Konzentration
+reduction|Reduzierung;Verminderung
+increase|Zunahme;Wachstum;Anstieg
+zone|Zone
+anything|alles
+@Reading Corner|20
+Arctic|Arktis
+to stick|stecken;kleben
+activity|Bewegung
+crew|Crew;Besatzung;Mannschaft
+to load|laden;beladen
+onto|auf ... hinauf
+sledge|Schlitten
+commander|Kapitän;Kapitänin
+south|nach Süden;südlich
+this far north|so weit im Norden
+north|nördlich
+icy|eisig
+starving|am Verhungern;hungrig;hungernd
+How did we get to this point?|Wie konnte es nur so weit kommen?
+after|nachdem
+Greenland|Grönland
+to make progress|vorankommen
+passage|Passage
+sea route|Seeweg
+officer|Offizier
+entertainment|Unterhaltung
+tinned|Dosen-;konserviert
+ration|Ration
+@Reading Corner|21
+rabbit|Kaninchen
+partridge|Rebhuhn
+to go wrong|schiefgehen
+to bury|begraben;beerdigen
+filled with|gefüllt mit
+fast-moving|sich schnell bewegend
+noise|Lärm
+thankfully|glücklicherweise
+somehow|irgendwie
+to get through sth|etwas überstehen
+spring|Frühling
+to melt|schmelzen
+cold|Erkältung;Kälte
+dog team|Hundegespann
+location|Aufenthaltsort
+trapped|gefangen;eingeschlossen
+salted|gesalzen;gepökelt
+to go bad|schlecht werden
+@Reading Corner|22
+mad|verrückt;wütend
+dying|im Sterben liegend;sterbend
+the unknown|das Unbekannte
+@Film Corner|25
+Arctic|arktisch
+northern|Nord-;nördlich
+wolf|Wolf
+bison|Bison;Büffel
+beluga whale|Weißwal
+to clean off|abwischen;abstreifen;abreiben
+skin|Haut;Fell
+seal|Seehund;Robbe
+#2|Inside India
+@Way In|30
+contrast|Gegensatz;Kontrast;Unterschied
+luxury|Luxus;Luxus-
+to experience|erleben;erfahren
+monument|Denkmal
+ritual|Ritual
+to worship|verehren;anbeten
+prayer|Gebet
+@Way In|31
+non-violent|friedlich;gewaltfrei
+violent|brutal;gewaltsam;gewalttätig
+all over|überall
+IT|Informatik;Informationstechnik
+service|Dienstleistung
+call centre|Callcenter
+Indian|Inder;Inderin
+wage|Lohn
+attractive|attraktiv
+traditional|traditionell
+generation|Generation
+marriage|Ehe;Heirat
+to arrange|arrangieren
+to be left alone|allein gelassen werden
+support|Unterstützung;Hilfe
+volunteer|ehrenamtlich
+organization|Organisation
+lord|Lord;Herr;Hoheit
+Persian|persisch
+at first sight|auf den ersten Blick
+palace|Palast
+to admire|bewundern
+@Station 1|Box
+period of time|Zeitraum
+contract|Vertrag
+travel|Reise-
+cost|Kosten;Preis
+expense|Kosten;Ausgabe
+document|Dokument
+orientation|Orientierung;Orientierungs-
+duty|Pflicht;Aufgabe
+to recommend|empfehlen
+to volunteer|sich freiwillig melden
+motivation|Motivation;Beweggründe
+counselling|Beratung
+promotion|Förderung;Beförderung
+trial period|Probezeit
+to appoint|ernennen
+to dismiss sb|jemandem kündigen;jemanden entlassen
+working conditions|Arbeitsbedingungen
+@Station 1|32
+orphanage|Waisenhaus
+included|inbegriffen
+vaccination|Impfung
+foreigner|Ausländer;Ausländerin;Fremder;Fremde
+to greet|grüßen;begrüßen
+to bow|sich verbeugen
+@Station 1|33
+building|Bau-
+youth club|Jugendtreff
+basic|Grund-
+shared|geteilt;Gemeinschafts-
+stray|streunend;herrenlos
+guest house|Gästehaus;Pension
+@Station 2|Box
+logistics|Logistik
+freight|Fracht;Güter
+product|Produkt;Erzeugnis
+raw material|Rohmaterial;Rohstoff
+to assemble|zusammenbauen;montieren
+finished|fertig
+to deliver|liefern
+to import|importieren;einführen
+warehouse|Lager;Lagerhalle;Depot
+to store|lagern;aufbewahren;speichern
+to pack|verpacken
+assembly|Fertigung;Montage
+delivery|Lieferung;Auslieferung;Zustellung
+storage|Speicherung;Lagerung
+to handle|umschlagen
+@Station 2|36
+to design|entwerfen;gestalten
+to promote|werben für
+to be connected|zusammenhängen;in Zusammenhang stehen
+possible|möglich
+truck|Truck;Lastwagen
+remote|fern;abgelegen
+airline|Fluggesellschaft
+to provide|bieten;bereitstellen;versorgen
+office|Geschäftsstelle
+responsibility|Verantwortung
+experienced|erfahren
+manager|Manager;Managerin;Geschäftsführer;Geschäftsführerin
+social|sozial;gesellschaftlich
+employee|Mitarbeiter;Mitarbeiterin;Arbeitnehmer;Arbeitnehmerin;Angestellter;Angestellte
+benefit|Leistung;Vergünstigung;Vorteil
+internship|Praktikum
+training|Schulungs-;Ausbildungs-
+transport|Verkehrsmittel;Transportmittel
+last|zuletzt
+updated|aktualisiert
+@Station 2|37
+promotion|Werbung
+@Station 2|38
+canteen|Kantine
+to mention|erwähnen
+@Reading Corner|40
+file|Akte;Mappe;Datei
+obituary|Traueranzeige;Nachruf
+Hindu|hinduistisch;Hindu
+fanatic|Fanatiker;Fanatikerin
+glasses|Brille
+determined|fest entschlossen;entschieden;zielstrebig
+soul|Seele
+law|Jura
+lawyer|Anwalt;Anwältin;Jurist;Juristin
+first-class|Erste-Klasse-
+guard|Zugbegleiter;Zugbegleiterin
+colonial|kolonial;Kolonial-
+to end|beenden;enden;aufhören
+speech|Rede
+writings|Schriften;Werke
+to resist|sich widersetzen;widerstehen
+to boycott|boykottieren
+independent|unabhängig
+deep|tief
+@Reading Corner|41
+basic food|Grundnahrungsmittel
+march|Marsch;Kundgebung
+to stand up for|sich einsetzen für
+to achieve|erreichen;erfolgreich sein;leisten;vollbringen
+@Reading Corner|42
+presenter|Moderator;Moderatorin
+silently|lautlos
+to beat|schlagen;besiegen
+to put one's life in danger|sich in Gefahr begeben;sich in Gefahr bringen
+injustice|Ungerechtigkeit
+to hear about sth|etwas erfahren
+none|keine
+injured|verletzt
+@Reading Corner|43
+Christian|Christ;Christin
+Buddhist|Buddhist;Buddhistin
+Sikh|Sikh
+rule|Herrschaft
+to divide into|teilen in;aufteilen in;unterteilen in
+extremist|Extremist;Extremistin;radikal;extremistisch
+principle|Prinzip;Leitsatz
+murder|Mord
+to end up|enden;landen
+blind|blind
+@Film Corner|45
+dabbawala|Dabba-Träger;Zusteller von Mittagessen in Mumbai
+address|Adresse
+@Checkpoint|Box
+household|Haushalt;Haushalts-
+pepper|Paprika;Paprikaschote
+packaging|Verpackung
+#3|New Zealand news
+@Way In|50
+literally|buchstäblich
+New Zealander|Neuseeländer;Neuseeländerin
+to get involved in|sich beteiligen an;sich engagieren für;sich einlassen auf
+stranded|gestrandet
+@Way In|51
+to move to|ziehen nach
+qualification|Qualifikation;Abschluss;Schulabschluss
+Maori|Maori;maorisch
+TV station|Fernsehsender
+to perform|aufführen;auftreten
+glacier|Gletscher
+fjord|Fjord
+subtropical|subtropisch
+to rescue|retten
+crane|Kran
+to report|melden
+clean-up|Säuberungsaktion
+to raise money|Geld aufbringen;Geld sammeln
+tail|Schwanz;Schweif
+@Station 1|Box
+upset|aufgebracht;bestürzt
+to kiss|küssen
+to make up with|sich versöhnen mit
+relationship|Beziehung
+to cheat on sb|jemanden betrügen
+to betray sb|jemandem untreu sein
+to break up|Schluss machen;auseinandergehen;sich auflösen
+to move in with sb|mit jemandem zusammenziehen
+to have a crush on sb|in jemanden verknallt sein;auf jemanden stehen
+to apologise|sich entschuldigen
+to quarrel|streiten
+to flirt|flirten
+to go out with sb|mit jemandem gehen
+to be in love with|verliebt sein in
+@Station 1|52
+to think|finden
+guy|Typ;Kerl
+apprentice|Lehrling;Auszubildender;Auszubildende
+to video chat|per Video chatten
+whenever|wann immer;immer wenn;so oft
+to be careful|vorsichtig sein
+to change one's mind|seine Meinung ändern
+to discuss|diskutieren;besprechen
+to advise|raten;beraten
+expectation|Erwartung
+might|könnte
+@Station 1|54
+to come in|hereinkommen
+@Station 2|Box
+to hit|erschüttern
+to collapse|einstürzen;zusammenbrechen;kollabieren
+to flood|überschwemmen;überfluten;fluten
+to block|blockieren;verstellen
+fire brigade|Feuerwehr
+to evacuate|evakuieren
+firefighter|Feuerwehrmann;Feuerwehrfrau
+rescue|Rettung;Rettungs-
+search|Suche;Such-
+to lose one's life|umkommen;ums Leben kommen
+to devastate|verwüsten;vernichten
+to cut off|abschneiden
+@Station 2|56
+owner|Besitzer;Besitzerin
+floor|Boden
+to shake|beben;zittern
+by|an
+shelter|Schutz;Obdach
+outside|nach draußen
+confusion|Verwirrung;Verwechslung
+to get through|durchkommen
+pile|Haufen;Stapel
+rubble|Trümmer;Schutt;Geröll
+thank God|Gott sei Dank
+left|übrig
+to dare|wagen;sich trauen
+completely|völlig
+covered in dust|staubbedeckt
+seriously|schwer;ernsthaft
+@Station 2|57
+to demolish|abreißen;einreißen
+hardly|kaum
+to keep up with|mithalten mit;Schritt halten mit
+@Station 2|59
+somewhere else|irgendwo anders
+@Reading Corner|60
+rider|Reiter;Reiterin
+best-selling|Bestseller;meistverkauft;meistgekauft
+great-|Ur-
+chief|Häuptling
+male|männlich
+heir|Erbe;Erbin
+to turn|werden
+no longer|nicht mehr;nicht länger
+darkness|Dunkelheit
+to try hard|sich anstrengen
+to lament|klagen
+verandah|Veranda
+to be up|auf sein
+sandal|Sandale
+ribbon|Band
+pigtail|Zopf
+to nod|nicken
+to drop|fallen lassen;fallen
+to serve sb right|jemandem recht geschehen;es verdient haben
+simply|schlicht;schlichtweg;schlechthin
+to dive|springen
+@Reading Corner|61
+overboard|über Bord
+lung|Lunge
+mask|Maske
+to yell|brüllen;laut schreien
+stingray|Stachelrochen
+frightened|verängstigt
+smiling|lächelnd
+to dog paddle|paddeln
+to float|schweben;treiben
+sharply|scharf
+to swallow|schlucken
+to splutter|ausspucken;prusten;stottern
+to drown|ertrinken
+off|von ... weg
+underwater|unter Wasser
+no matter|egal;ganz gleich
+gotten|gekommen;geworden
+whatever|egal was;egal welche
+panic|Panik
+flash|Blitz;Lichtblitz
+closely|genau
+satisfied|zufrieden;überzeugt
+heart attack|Herzinfarkt
+@Reading Corner|62
+crayfish|Languste;Flusskrebs
+silver|Silber;Silber-
+to tread|treten;betreten
+to appear|auftauchen;erscheinen
+to blink|blinzeln
+carving|Schnitzerei
+portent|Omen;Zeichen;Vorzeichen
+to tremble|zittern;beben
+anticipation|Vorahnung;Erwartung
+Let it be done.|Lass es geschehen.
+@Film Corner|65
+to form|bilden
+tectonic plate|tektonische Platte
+ash|Asche
+spring|Quelle
+geyser|Geysir
